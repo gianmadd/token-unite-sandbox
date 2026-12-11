@@ -1,0 +1,5 @@
+# token-unite manifest. Draft: the schema is not final.
+pitch: A tiny slugify library, used as test data for token-unite.
+max_open_prs: 3
+rules: |
+  Keep changes small. Every implement Task must leave `npm test` passing.
