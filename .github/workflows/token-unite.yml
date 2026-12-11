@@ -9,5 +9,4 @@ jobs:
   run:
     runs-on: ubuntu-latest
     steps:
-      # Points at the integration branch until token-unite's main has the Action.
-      - uses: gianmadd/token-unite@feat/1-showcase-site-and-task-action
+      - uses: gianmadd/token-unite@main
