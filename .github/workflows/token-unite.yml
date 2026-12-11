@@ -1,0 +1,13 @@
+name: token-unite
+on:
+  issue_comment: { types: [created] }
+  schedule: [{ cron: '0 * * * *' }]
+  workflow_dispatch:
+permissions: { issues: write, pull-requests: read, contents: read }
+concurrency: { group: "token-unite-${{ github.event.issue.number || github.run_id }}" }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      # Points at the integration branch until token-unite's main has the Action.
+      - uses: gianmadd/token-unite@feat/1-showcase-site-and-task-action
