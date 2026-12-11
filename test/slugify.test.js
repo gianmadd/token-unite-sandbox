@@ -5,3 +5,7 @@ import { slugify } from '../src/slugify.js';
 test('joins words with dashes', () => {
   assert.equal(slugify('Hello World'), 'hello-world');
 });
+
+test('drops leading and trailing dashes', () => {
+  assert.equal(slugify('  Hello!  '), 'hello');
+});
